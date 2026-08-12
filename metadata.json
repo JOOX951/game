@@ -1,0 +1,8 @@
+{
+  "name": "GameSense",
+  "description": "Smart gaming companion app for instant game compatibility checks and camera-based error fixing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
